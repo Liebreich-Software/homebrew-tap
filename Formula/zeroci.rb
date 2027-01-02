@@ -1,8 +1,8 @@
 class Zeroci < Formula
   desc "Offline GitHub Actions, Dockerfile & Compose security auditor"
   homepage "https://liebreichsoftware.com/apps/zeroci/"
-  url "https://github.com/Liebreich-Software/zeroci/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "e20b968bbe76983c343b33b754b52098306fc4f11062a1f38028a0bff244d81f"
+  url "https://github.com/Liebreich-Software/zeroci/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "c680fe15b6496bdac45ca7332c7b14ba7c3915ffd223598a88d7f473409b22b8"
   license "Apache-2.0"
 
   depends_on "node"

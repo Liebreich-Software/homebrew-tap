@@ -11,7 +11,7 @@ brew tap liebreich-software/tap
 | Formula | Version | Binaries | Install |
 |---|---:|---|---|
 | **`xrechnung-cli`** | `1.0.3` | `xrechnung-cli`, `xrechnung-check` | `brew install liebreich-software/tap/xrechnung-cli` |
-| **`zeroci`** | `1.1.0` | `zeroci-audit`, `zeroci` | `brew install liebreich-software/tap/zeroci` |
+| **`zeroci`** | `1.2.0` | `zeroci-audit`, `zeroci` | `brew install liebreich-software/tap/zeroci` |
 | **`liebreich-mcp-compliance`** | `1.6.0` | `liebreich-mcp-compliance`, `liebreich`, `xrechnung-en16931-check` | `brew install liebreich-software/tap/liebreich-mcp-compliance` |
 
 ## 1. `xrechnung-cli` (XRechnung 3.0.2 · ZUGFeRD 2.3 · EN 16931)
