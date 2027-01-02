@@ -1,6 +1,12 @@
 # Liebreich Software Homebrew Tap
 
+[![PyPI](https://img.shields.io/pypi/v/liebreich?style=flat-square&color=3776AB)](https://pypi.org/project/liebreich/)
+[![npm](https://img.shields.io/npm/v/liebreich-mcp-compliance?style=flat-square&color=cb3837)](https://www.npmjs.com/package/liebreich-mcp-compliance)
+[![ZeroCI CI](https://github.com/Liebreich-Software/zeroci/actions/workflows/ci.yml/badge.svg)](https://github.com/Liebreich-Software/zeroci/actions/workflows/ci.yml)
+
 Official Homebrew formulas for Liebreich Software's zero-egress EU compliance, CI/CD security, and e-invoicing CLIs.
+
+> **Enterprise Procurement & Security Review:** [1-Page Zero-Egress Security, GDPR AVV & Offline-Verification Dossier (PDF, 97 KB)](https://liebreichsoftware.com/assets/docs/liebreich-zero-egress-security-avv-2027.pdf) · [15s XRechnung KoSIT Walkthrough](https://liebreichsoftware.com/assets/demos/demo_01_xrechnung_kosit_pdf.webp) · [15s ZeroCI Offline Walkthrough](https://liebreichsoftware.com/assets/demos/demo_02_zeroci_offline_scanner.webp)
 
 ```bash
 brew tap liebreich-software/tap
@@ -49,3 +55,11 @@ liebreich --help
 
 - Agent docs & remote MCP endpoint: https://liebreichsoftware.com/agents/
 - Source repository: https://github.com/Liebreich-Software/liebreich-mcp-compliance
+
+## Cross-Platform Zero-Install Alternatives (`npx`, `uvx`, GitHub Actions)
+
+| Ecosystem | Command / Action |
+|---|---|
+| **Python (`PyPI liebreich 1.3.0`)** | `uvx liebreich xrechnung ./invoice.xml` · `uvx liebreich zeroci .` · `uvx liebreich mcp` |
+| **Node.js (`npm 1.6.0`)** | `npx -y liebreich-mcp-compliance xrechnung-local ./invoice.xml` |
+| **GitHub Actions** | `Liebreich-Software/zeroci@v1` (`v1.2.0`) · `Liebreich-Software/xrechnung-kosit-action@v1` (`v1.1.1`) · `Liebreich-Software/eu-compliance-action@v2` (`v2.0.3`) |
