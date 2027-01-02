@@ -2,7 +2,7 @@ class LiebreichMcpCompliance < Formula
   desc "Zero-dependency CLI, Ed25519 verifier & stdio MCP bridge for EU compliance"
   homepage "https://liebreichsoftware.com/agents/"
   url "https://github.com/Liebreich-Software/liebreich-mcp-compliance/archive/refs/tags/v1.6.0.tar.gz"
-  sha256 "44113935f721442324134919946518f316af90e17f6ea3335418f0eaf9562597"
+  sha256 "30cf8700e9373231a4399a1e7f2d9eb2b329c270a095e5a8117ba7d7a06a4ff1"
   license "MIT"
 
   depends_on "node"
