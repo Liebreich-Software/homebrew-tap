@@ -19,8 +19,8 @@ brew tap liebreich-software/tap
 | Formula | Version | Binaries | Install |
 |---|---:|---|---|
 | **`xrechnung-cli`** | `1.0.3` | `xrechnung-cli`, `xrechnung-check` | `brew install liebreich-software/tap/xrechnung-cli` |
-| **`zeroci`** | `1.2.0` | `zeroci-audit`, `zeroci` | `brew install liebreich-software/tap/zeroci` |
-| **`liebreich-mcp-compliance`** | `1.6.0` | `liebreich-mcp-compliance`, `liebreich`, `xrechnung-en16931-check` | `brew install liebreich-software/tap/liebreich-mcp-compliance` |
+| **`zeroci`** | `1.2.1` | `zeroci-audit`, `zeroci` | `brew install liebreich-software/tap/zeroci` |
+| **`liebreich-mcp-compliance`** | `1.6.1` | `liebreich-mcp-compliance`, `liebreich`, `xrechnung-en16931-check` | `brew install liebreich-software/tap/liebreich-mcp-compliance` |
 
 ## 1. `xrechnung-cli` (XRechnung 3.0.2 · ZUGFeRD 2.3 · EN 16931)
 
@@ -34,9 +34,9 @@ xrechnung-cli --help
 - Web validator & KoSIT compliance reports: https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/?src=homebrew
 - Source repository: https://github.com/Liebreich-Software/xrechnung-cli
 
-## 2. `zeroci` (Offline GitHub Actions, Dockerfile & Compose Security Auditor)
+## 2. `zeroci` (Offline GitHub Actions, AI-Reviewer CI, Dockerfile & Compose Security Auditor)
 
-100% offline CI/CD and container security auditor with 26 deterministic rules and SARIF 2.1.0 export.
+100% offline CI/CD and container security auditor with 28 deterministic rules (including 2027-01 AI-Reviewer CI supply-chain rules) and SARIF 2.1.0 export.
 
 ```bash
 brew install liebreich-software/tap/zeroci
@@ -62,6 +62,6 @@ liebreich --help
 
 | Ecosystem | Command / Action |
 |---|---|
-| **Python (`PyPI liebreich 1.3.0`)** | `uvx liebreich xrechnung ./invoice.xml` · `uvx liebreich zeroci --repo .` · `uvx liebreich mcp` |
-| **Node.js (`npm 1.6.0`)** | `npx -y liebreich-mcp-compliance xrechnung-local ./invoice.xml` |
-| **GitHub Actions** | `Liebreich-Software/zeroci@v1` (`v1.2.0`) · `Liebreich-Software/xrechnung-kosit-action@v1` (`v1.1.1`) · `Liebreich-Software/eu-compliance-action@v2` (`v2.0.3`) |
+| **Python (`PyPI liebreich 1.3.1`)** | `uvx liebreich xrechnung ./invoice.xml` · `uvx liebreich zeroci .` · `uvx liebreich mcp` |
+| **Node.js (`npm 1.6.1`)** | `npx -y liebreich-mcp-compliance xrechnung-local ./invoice.xml` |
+| **GitHub Actions** | `Liebreich-Software/zeroci@v1` (`v1.2.1`) · `Liebreich-Software/xrechnung-kosit-action@v1` (`v1.1.1`) · `Liebreich-Software/eu-compliance-action@v2` (`v2.0.4`) |

@@ -1,8 +1,8 @@
 class Zeroci < Formula
-  desc "Offline GitHub Actions, Dockerfile & Compose security auditor"
+  desc "Offline GitHub Actions, AI-Reviewer CI, Dockerfile & Compose security auditor"
   homepage "https://liebreichsoftware.com/apps/zeroci/"
-  url "https://github.com/Liebreich-Software/zeroci/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "c680fe15b6496bdac45ca7332c7b14ba7c3915ffd223598a88d7f473409b22b8"
+  url "https://github.com/Liebreich-Software/zeroci/archive/refs/tags/v1.2.1.tar.gz"
+  sha256 "887bb424871c07f6dc36cb417e6fa7c478fb8e9268829779292343feed37be43"
   license "Apache-2.0"
 
   depends_on "node"
@@ -21,6 +21,7 @@ class Zeroci < Formula
 
   test do
     assert_match "Usage: zeroci-audit", shell_output("#{bin}/zeroci-audit --help")
+    assert_match "1.2.1", shell_output("#{bin}/zeroci-audit --version")
     assert_match "Usage: zeroci-audit", shell_output("#{bin}/zeroci --help")
 
     empty_dir = testpath/"empty"
@@ -29,9 +30,23 @@ class Zeroci < Formula
     assert_match "no_supported_files", empty_out
 
     bad_dir = testpath/"bad"
-    bad_dir.mkpath
+    (bad_dir/".github/workflows").mkpath
     (bad_dir/"Dockerfile").write("FROM ubuntu:latest\nRUN curl -sSL https://example.com/install.sh | sh\n")
+    (bad_dir/".github/workflows/ai.yml").write(<<~YAML)
+      name: AI Review
+      on: issue_comment
+      permissions:
+        contents: write
+      jobs:
+        r:
+          runs-on: ubuntu-latest
+          steps:
+            - uses: anthropics/claude-code-action@main
+            - run: claude -p review --dangerously-skip-permissions
+    YAML
     bad_out = shell_output("#{bin}/zeroci-audit --repo #{bad_dir} --format json --fail-on error 2>&1", 1)
     assert_match "ZC-DKR-", bad_out
+    assert_match "ZC-GHA-013", bad_out
+    assert_match "ZC-GHA-014", bad_out
   end
 end
