@@ -6,7 +6,9 @@
 
 Official Homebrew formulas for Liebreich Software's zero-egress EU compliance, CI/CD security, and e-invoicing CLIs.
 
-> **Enterprise Procurement & Security Review:** [1-Page Zero-Egress Security, GDPR AVV & Offline-Verification Dossier (PDF, 97 KB)](https://liebreichsoftware.com/assets/docs/liebreich-zero-egress-security-avv-2027.pdf) · [15s XRechnung KoSIT Walkthrough](https://liebreichsoftware.com/assets/demos/demo_01_xrechnung_kosit_pdf.webp) · [15s ZeroCI Offline Walkthrough](https://liebreichsoftware.com/assets/demos/demo_02_zeroci_offline_scanner.webp)
+> **Enterprise Procurement & Security Review:** [1-Page Zero-Egress Security & GDPR AVV (PDF, 97 KB)](https://liebreichsoftware.com/assets/docs/liebreich-zero-egress-security-avv-2027.pdf) · [2-Page CAIQ-Lite v4.0.3 (PDF, 125 KB)](https://liebreichsoftware.com/assets/docs/liebreich-enterprise-caiq-lite-2027.pdf) · [CycloneDX 1.5 SBOM Index (JSON)](https://liebreichsoftware.com/assets/docs/liebreich-sbom-index-2027.json) · [15s XRechnung Demo MP4](https://liebreichsoftware.com/assets/demos/demo_01_xrechnung_kosit_pdf.mp4) · [15s ZeroCI Demo MP4](https://liebreichsoftware.com/assets/demos/demo_02_zeroci_offline_scanner.mp4) · [SECURITY.md](SECURITY.md)
+
+![ZeroCI 15s Offline CLI Walkthrough](https://liebreichsoftware.com/assets/demos/demo_02_zeroci_offline_scanner.webp)
 
 ```bash
 brew tap liebreich-software/tap
