@@ -60,6 +60,6 @@ liebreich --help
 
 | Ecosystem | Command / Action |
 |---|---|
-| **Python (`PyPI liebreich 1.3.0`)** | `uvx liebreich xrechnung ./invoice.xml` · `uvx liebreich zeroci .` · `uvx liebreich mcp` |
+| **Python (`PyPI liebreich 1.3.0`)** | `uvx liebreich xrechnung ./invoice.xml` · `uvx liebreich zeroci --repo .` · `uvx liebreich mcp` |
 | **Node.js (`npm 1.6.0`)** | `npx -y liebreich-mcp-compliance xrechnung-local ./invoice.xml` |
 | **GitHub Actions** | `Liebreich-Software/zeroci@v1` (`v1.2.0`) · `Liebreich-Software/xrechnung-kosit-action@v1` (`v1.1.1`) · `Liebreich-Software/eu-compliance-action@v2` (`v2.0.3`) |
